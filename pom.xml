@@ -51,7 +51,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.5.0</version>
                 <configuration>
-                    <mainClass>HelloWorld</mainClass>
+                    <mainClass>WorldClock</mainClass>
                 </configuration>
             </plugin>
         </plugins>
