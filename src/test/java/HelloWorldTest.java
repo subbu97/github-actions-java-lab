@@ -10,7 +10,7 @@ class HelloWorldTest {
 
     @Test
     void messageIsExpectedGreeting() {
-        assertEquals("Hello, World! Subbu", HelloWorld.getMessage());
+        assertEquals("Hello, World Subbu!", HelloWorld.getMessage());
     }
 
     @Test
