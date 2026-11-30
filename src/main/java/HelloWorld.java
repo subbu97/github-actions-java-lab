@@ -5,7 +5,7 @@ public class HelloWorld {
     private static final Logger LOGGER = LogManager.getLogger(HelloWorld.class);
 
     static String getMessage() {
-        return "Hello, World! Subbu";
+        return "Hello, World Subbu!";
     }
 
     public static void main(String[] args) {
